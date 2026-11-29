@@ -4,8 +4,6 @@ A React web app for managing support tickets: list, filter, search, create, chan
 
 It talks to the **[tickets-api](https://github.com/CoralBareket/tickets-api)** backend.
 
-![Screenshot](docs/screenshot.png)
-
 ## Tech stack
 
 - React 19 + TypeScript
