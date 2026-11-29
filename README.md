@@ -1,8 +1,8 @@
-# Tickets Client
+# Tickets Client - Assignment Part B (Client Side)
 
 A React web app for managing support tickets: list, filter, search, create, change status and delete.
 
-This is the assignment Part B client side. It talks to the **[tickets-api](https://github.com/CoralBareket/tickets-api)** backend.
+It talks to the **[tickets-api](https://github.com/CoralBareket/tickets-api)** backend.
 
 ![Screenshot](docs/screenshot.png)
 
